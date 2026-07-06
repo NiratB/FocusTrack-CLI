@@ -1,0 +1,26 @@
+# FocusTrack CLI
+
+A Command Line Interface (CLI) application developed in Python, designed to track and manage study sessions effectively for academic preparation.
+
+## Inspiration and Objectives
+The transition to university education is a critical milestone that significantly shapes one's future. Recognizing that time is a highly valuable and limited resource, effective time management becomes a foundational skill for achieving academic excellence. 
+
+This project was developed with a dual purpose:
+1. **Academic Preparation:** To create a practical tool that systematically tracks study hours, ensuring disciplined and rigorous preparation for university admissions.
+2. **Skill Development:** To gain hands-on programming experience. Building this application serves as a practical exercise to translate theoretical coding knowledge into a functional, real-world system, thereby improving software development skills and logical thinking.
+
+## Key Features
+- **Session Timer:** Allows users to input a specific subject and set a dedicated time limit for each study session.
+- **Automated Data Logging:** Automatically records the completion timestamp, subject name, and session duration into a CSV (Comma-Separated Values) file for secure, long-term data retention.
+- **Statistical Reporting:** Calculates and displays the accumulated study time across all subjects, providing clear insights into overall academic productivity.
+
+## Technology Stack
+- **Programming Language:** Python 3
+- **Standard Libraries:** `time`, `csv`, `os`, `datetime` (Built-in libraries, requiring no external dependencies or additional installations)
+
+## How to Run the Application
+1. Clone this repository to your local machine.
+2. Navigate to the project directory.
+3. Execute the script via terminal or command prompt using the following command:
+   ```bash
+   python focustrack.py
